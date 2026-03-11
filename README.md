@@ -90,3 +90,8 @@ Para`i = 0` hasta`numero_de_trabajadores - 1`, 1
 finPara
 
 Fin
+
+
+<img width="718" height="901" alt="image" src="https://github.com/user-attachments/assets/f63cbb7a-f46c-4e1b-a01a-a152398e9584" />
+<img width="762" height="753" alt="image" src="https://github.com/user-attachments/assets/81676c3a-23f1-495e-a682-b9577d06aeb1" />
+
