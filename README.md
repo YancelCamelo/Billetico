@@ -60,6 +60,11 @@ La herramienta es fácil de usar y no requiera conocimientos técnicos avanzados
 2.	Para cada integrante válido: Se calcula la nómina individual correctamente y se muestra el valor calculado.
 3.	El sistema muestra el total consolidado de la nómina mensual.
 
+**Diagrama UML**
+
+<img width="1444" height="728" alt="image" src="https://github.com/user-attachments/assets/24515938-92ef-4beb-ad0a-65732e072597" />
+
+
 **Pseudocódigo**
 
     Inicio 
@@ -79,3 +84,10 @@ La herramienta es fácil de usar y no requiera conocimientos técnicos avanzados
     finPara
 
     Fin
+
+
+**DIAGRAMA DE FLUJO**
+
+<img width="852" height="917" alt="image" src="https://github.com/user-attachments/assets/5f4f31be-19dd-480c-9b1a-f9773682886f" />
+<img width="850" height="917" alt="image" src="https://github.com/user-attachments/assets/95688305-4b92-40dd-8749-b4197fbc05b1" />
+
